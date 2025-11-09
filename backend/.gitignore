@@ -1,0 +1,8 @@
+# Node modules (very large, auto-generated)
+node_modules/
+
+# Environment variables (keep secrets safe)
+.env
+
+# Log files
+*.log
